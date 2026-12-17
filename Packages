@@ -84,3 +84,22 @@ MD5sum: e6ab51c8efb6152f3454de8edb23f03c
 SHA1: 93da6708a16b87ee06df27b3546d50a7a1289a3f
 SHA256: 495ace81f8273ace3a9c89942b70329159ba60a6a3c8edd8ebf7f3d3d4c0412f
 
+Package: com.lehong.deviceflow
+Name: DeviceFlow
+Description: An awesome application for Device Management!
+Maintainer: LeHong
+Author: LeHong
+Section: Utilities
+Depends: firmware (>= 15.0), ellekit, ldid, openssh, sqlite3, adv-cmds, coreutils, system-cmds, network-cmds, shell-cmds, ca-certificates, uikittools
+Recommends: com.tigisoftware.filza
+Conflicts: com.ban.devicetool
+Replaces: com.ban.devicetool
+Architecture: iphoneos-arm64
+Version: 302
+Installed-Size: 4032
+Filename: debs_Repo/com.lehong.deviceflow_302.deb
+Size: 1665170
+MD5sum: 83974d88cade5b0a9488f5cc8095bf70
+SHA1: b703edaf55fc5a6a46a10db370ae22f58053462b
+SHA256: b5b709d046070a7488a25e8f9173b7e7bff2dca01498a1e8b1f4ab771d2bf96c
+
